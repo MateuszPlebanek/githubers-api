@@ -1,0 +1,8 @@
+target/
+.settings/
+.project
+.classpath
+.metadata/
+Servers/
+.DS_Store
+*.class
